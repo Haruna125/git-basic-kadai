@@ -1,0 +1,56 @@
+Last login: Sat Dec  5 02:31:30 on ttys001
+nishiokaharuna@Mac ~ % cd ~
+mkdir git_challenge
+cd git_challenge
+git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /Users/nishiokaharuna/git_challenge/.git/
+nishiokaharuna@Mac git_challenge % touch hello_world.txt
+nishiokaharuna@Mac git_challenge % echo "Hello, world!" >> hello_world.txt
+git add hello_world.txt
+git commit -m "Hello, world!を追加"
+dquote> 
+nishiokaharuna@Mac git_challenge % echo 'Hello, world!' > hello_world.txt
+git add hello_world.txt
+git commit -m 'Hello, world!を追加'
+[master (root-commit) 400731e] Hello, world!を追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+nishiokaharuna@Mac git_challenge % echo 'こんにちは、世界！' >> hello_world.txt
+git add hello_world.txt
+git commit -m 'こんにちは、世界！を追加'
+[master efd8414] こんにちは、世界！を追加
+ 1 file changed, 1 insertion(+)
+nishiokaharuna@Mac git_challenge % git --no-pager log --oneline -p -- hello_world.txt
+efd8414 (HEAD -> master) こんにちは、世界！を追加
+diff --git a/hello_world.txt b/hello_world.txt
+index af5626b..8ee003c 100644
+--- a/hello_world.txt
++++ b/hello_world.txt
+@@ -1 +1,2 @@
+ Hello, world!
++こんにちは、世界！
+400731e Hello, world!を追加
+diff --git a/hello_world.txt b/hello_world.txt
+new file mode 100644
+index 0000000..af5626b
+--- /dev/null
++++ b/hello_world.txt
+@@ -0,0 +1 @@
++Hello, world!
+nishiokaharuna@Mac git_challenge % mkdir -p ~/git-basic-kadai/kadai_005
+touch ~/git-basic-kadai/kadai_005/kadai_005.txt
+nishiokaharuna@Mac git_challenge % open -e ~/git-basic-kadai/kadai_005/kadai_005.txt
+nishiokaharuna@Mac git_challenge % 
